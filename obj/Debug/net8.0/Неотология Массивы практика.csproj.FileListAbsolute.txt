@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\bin\Debug\net8.0\Неотология Массивы практика.exe
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\bin\Debug\net8.0\Неотология Массивы практика.deps.json
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\bin\Debug\net8.0\Неотология Массивы практика.runtimeconfig.json
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\bin\Debug\net8.0\Неотология Массивы практика.dll
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\bin\Debug\net8.0\Неотология Массивы практика.pdb
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\obj\Debug\net8.0\Неотология Массивы практика.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\obj\Debug\net8.0\Неотология Массивы практика.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\obj\Debug\net8.0\Неотология Массивы практика.AssemblyInfo.cs
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\obj\Debug\net8.0\Неотология Массивы практика.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\obj\Debug\net8.0\Неотология Массивы практика.dll
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\obj\Debug\net8.0\refint\Неотология Массивы практика.dll
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\obj\Debug\net8.0\Неотология Массивы практика.pdb
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\obj\Debug\net8.0\Неотология Массивы практика.genruntimeconfig.cache
+C:\Users\user\source\repos\Неотология Массивы практика\Неотология Массивы практика\obj\Debug\net8.0\ref\Неотология Массивы практика.dll
